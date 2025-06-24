@@ -1,25 +1,14 @@
-## Hi there 👋
+## Привет! 👋
+Я Backend Engeener / Python Developer, на этой странице ты можешь ознакомиться с моими проектами.
 
-<!--
-**pavelmaksimov/pavelmaksimov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я увлечен проектированием ПО, изучаю паттерны и принципы, позволяющие управлять сложностью и сохранять качество кода.
 
-Here are some ideas to get you started:
+Подписывайтесь на мой телеграм [канал](https://t.me/metacodetext), чтобы изучать паттерны проектирования, 
+узнавать об инструментах серверной разработки и тестирования, вместе со мной.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
---># Pavel Maksimov
+## 🚀 Мои проекты
 
-**Python Developer | Backend Engineer**
-
-## 🚀 Pinned Projects
-
-### 🛠️ Linters
+### 🛠️ Статические анализаторы
 
 Я создал несколько статических анализаторов для управления сложностью 
 и контроля архитектурных ограничений в Python-проектах.
@@ -72,7 +61,7 @@ https://github.com/pavelmaksimov/bounded-contexts-linter
 Поддерживает работу как отдельный инструмент и как плагин для flake8.
 </details>
 
-### ⚙️ Tools
+### ⚙️ Инструменты для разработки
 <details>
 <summary>🏛️ project-architecture-template - Шаблон слоистой архитектуры для Python проектов.</summary>
 https://github.com/pavelmaksimov/project-architecture-template
@@ -89,7 +78,7 @@ https://github.com/pavelmaksimov/project-architecture-template
 </details>
 
 <details>
-<summary>🏗️ sqlalchemy-fastapi-endpoint-factory - Генератор CRUD эндпоинтов</summary>
+<summary>🏗️ sqlalchemy-fastapi-endpoint-factory - Генератор CRUD эндпоинтов для FastAPI</summary>
 https://github.com/pavelmaksimov/sqlalchemy-fastapi-endpoint-factory
 
 Инструмент для автоматической генерации CRUD-эндпоинтов FastAPI на основе моделей SQLAlchemy. 
@@ -117,6 +106,6 @@ https://github.com/pavelmaksimov/sqlalchemy-fastapi-endpoint-factory
 
 ---
 
-## 📬 Contact Me
+## 📬 Контакты
 
 Telegram: [@pavel_maksimow](https://t.me/pavel_maksimow)
