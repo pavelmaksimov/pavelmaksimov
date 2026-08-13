@@ -8,6 +8,12 @@
 
 ## 🚀 Мои проекты
 
+### AI
+
+[Cтек и Harness](https://github.com/pavelmaksimov/agent-setup)
+
+Мой шаблон для [LLM wiki]([https://github.com/pavelmaksimov/tapi-yandex-market](https://github.com/pavelmaksimov/llm-wiki-template))
+
 ### 🛠️ Статические анализаторы
 
 Я создал несколько статических анализаторов для управления сложностью 
