@@ -12,7 +12,7 @@
 
 [Cтек и Harness](https://github.com/pavelmaksimov/agent-setup)
 
-Мой шаблон для [LLM wiki]([https://github.com/pavelmaksimov/tapi-yandex-market](https://github.com/pavelmaksimov/llm-wiki-template))
+Шаблон для [LLM wiki](https://github.com/pavelmaksimov/llm-wiki-template)
 
 ### 🛠️ Статические анализаторы
 
