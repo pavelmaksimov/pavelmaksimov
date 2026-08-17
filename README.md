@@ -14,6 +14,8 @@ I share my experiments, tools, and findings in my Telegram [channel](https://t.m
 
 [Stack & Harness](https://github.com/pavelmaksimov/agent-setup) — a quick start for new projects
 
+[Python Harness](https://github.com/pavelmaksimov/python-harness) — a quick start for python projects
+
 [LLM Wiki](https://github.com/pavelmaksimov/llm-wiki-template) template
 
 ### 🛠️ Static Analyzers
