@@ -18,6 +18,8 @@ I share my experiments, tools, and findings in my Telegram [channel](https://t.m
 
 [LLM Wiki](https://github.com/pavelmaksimov/llm-wiki-template) template
 
+[harness-benchmark](https://github.com/pavelmaksimov/harness-benchmark/tree/master) - benchmark for harness
+
 ### 🛠️ Static Analyzers
 
 I've created several static analysis tools for managing complexity and enforcing architectural constraints in Python projects.
