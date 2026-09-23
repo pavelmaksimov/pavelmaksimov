@@ -82,6 +82,10 @@ Can be used as a standalone tool or as a flake8 plugin.
 
 </details>
 
+[nocomment-linter](https://github.com/pavelmaksimov/nocomment-linter)
+
+[patch-linter](https://github.com/pavelmaksimov/patch-linter)
+
 ### ⚙️ Development Tools
 
 <details>
@@ -113,6 +117,7 @@ For example, an endpoint for any Pydantic model can be generated with a single l
 Useful for prototyping and speeding up development with FastAPI and SQLAlchemy.
 
 </details>
+
 
 ### 📡 API Clients
 
