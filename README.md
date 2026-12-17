@@ -6,8 +6,6 @@ In the past, I focused heavily on software architecture, design patterns, and pr
 
 My current focus is on studying and comparing different harness approaches, finding the most effective ones, and designing development flows and multi-agent orchestration that help AI agents build software more reliably, efficiently, and with higher quality.
 
-I share my experiments, tools, and findings in my Telegram [channel](https://t.me/metacodetext).
-
 ## 🚀 My Projects
 
 ### AI
